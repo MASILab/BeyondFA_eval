@@ -1,5 +1,7 @@
 # Beyond FA Evaluation
 
+## This challenge has closed -- thank you to all participants!!
+
 # Beyond FA MLP
 Architecture for BFA evaluation method for teams to test their approaches
 
