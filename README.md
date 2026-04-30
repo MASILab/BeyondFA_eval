@@ -2,6 +2,8 @@
 
 ## This challenge has closed -- thank you to all participants!!
 
+We will submit our work to JMI shortly!
+
 # Beyond FA MLP
 Architecture for BFA evaluation method for teams to test their approaches
 
